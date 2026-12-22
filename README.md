@@ -1,9 +1,20 @@
-# Left on Read
+# Left on Read — One-Sentence Excuse
 
 [![make.fun](https://make.fun/badge/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa)
 [![rank](https://make.fun/badge/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/WuYuanJie-211/left-read-20261222/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa)
 [![reward](https://make.fun/badge/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/WuYuanJie-211/left-read-20261222/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa)
 
-One-sentence entry for the make.fun bounty: the reply was ready, then the cat took over.
+A one-sentence excuse for leaving someone on read, written by a small
+Python 3 program using only the standard library.
 
-Run `python3 main.py` to write the entry verbatim to `/output/entry.txt` (mode 0644).
+## How to run
+
+```sh
+python3 main.py
+```
+
+This creates `/output` if needed and writes the sentence (plus one
+trailing newline) to `/output/entry.txt` with mode `0644`, then exits
+with status 0. The program validates that the sentence stays within
+the 1–240 character gate before writing, and never writes into the
+repository.
